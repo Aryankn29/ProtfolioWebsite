@@ -1,11 +1,597 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>My Personal Site</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aryan Namboodiri - Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Icon library (for rubric bonus): Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      referrerpolicy="no-referrer"
+    />
 </head>
 <body>
-  <!-- Add your HTML content here -->
+    <!-- Navigation -->
+    <nav class="nav" id="top-nav">
+      <div class="nav-inner">
+        <button class="nav-logo" data-scroll-target="home">
+          Portfolio
+        </button>
+        <div class="nav-links">
+          <button data-scroll-target="home">Home</button>
+          <button data-scroll-target="about">About</button>
+          <button data-scroll-target="skills">Skills</button>
+          <button data-scroll-target="projects">Projects</button>
+          <button data-scroll-target="contact">Contact</button>
+        </div>
+        <button class="nav-burger" id="nav-burger" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+      <div class="nav-mobile" id="nav-mobile">
+        <button data-scroll-target="home">Home</button>
+        <button data-scroll-target="about">About</button>
+        <button data-scroll-target="skills">Skills</button>
+        <button data-scroll-target="projects">Projects</button>
+        <button data-scroll-target="contact">Contact</button>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="hero-overlay"></div>
+      <canvas id="hero-particles"></canvas>
+
+      <!-- Glowing sun beacon -->
+      <div class="hero-sun-wrapper">
+        <div class="hero-sun">
+          <div class="hero-sun-core"></div>
+          <div class="hero-sun-glow hero-sun-glow-1"></div>
+          <div class="hero-sun-glow hero-sun-glow-2"></div>
+          <!-- Rays -->
+          <div class="hero-sun-rays">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-content">
+        <h1 class="hero-title">Software Engineer</h1>
+        <div class="hero-divider"></div>
+        <p class="hero-subtitle">CS Student at Arizona State University</p>
+        <p class="hero-text">
+          Building the future with AI, data-driven systems, and modern web
+          technologies
+        </p>
+        <button class="btn-primary" data-scroll-target="about">
+          <span>Explore My Work</span>
+        </button>
+      </div>
+
+      <button class="hero-scroll" data-scroll-target="about" aria-label="Scroll">
+        ⌄
+      </button>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section section-gradient">
+      <div class="section-inner">
+        <div class="section-header center">
+          <h2 class="section-title">About Me</h2>
+          <div class="section-underline"></div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-image-wrapper">
+            <div class="about-image-frame">
+              <img src="img/Me.png" alt="Portrait of Aryan Namboodiri" />
+            </div>
+            <div class="about-image-glow"></div>
+          </div>
+
+          <div class="about-cards">
+            <article class="info-card">
+              <div class="info-icon" aria-hidden="true"><i class="fa-solid fa-bullseye"></i></div>
+              <div>
+                <h3>Mission</h3>
+                <p>
+                  Aspiring software engineer seeking to contribute to Maricopa
+                  County's Enterprise Technology &amp; Innovation team.
+                </p>
+              </div>
+            </article>
+
+            <article class="info-card">
+              <div class="info-icon" aria-hidden="true"><i class="fa-solid fa-graduation-cap"></i></div>
+              <div>
+                <h3>Education</h3>
+                <p>
+                  Computer Science student at Arizona State University, building
+                  a strong foundation in software engineering and computer
+                  systems.
+                </p>
+              </div>
+            </article>
+
+            <article class="info-card">
+              <div class="info-icon" aria-hidden="true"><i class="fa-solid fa-briefcase"></i></div>
+              <div>
+                <h3>Focus</h3>
+                <p>
+                  Passionate about applying AI, data-driven systems, and modern
+                  web technologies to improve transparency and public service.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section section-solid">
+      <div class="section-inner">
+        <div class="section-header center">
+          <h2 class="section-title">Technical Skills</h2>
+          <div class="section-underline"></div>
+          <p class="section-subtitle">
+            Specialized in building robust, scalable applications with
+            cutting-edge technologies
+          </p>
+        </div>
+
+        <div class="skills-grid" id="skills-accordion">
+          <!-- Programming Languages -->
+          <article class="skill-card" data-skill-index="0">
+            <button class="skill-header">
+              <div class="skill-header-main">
+                <div class="skill-icon skill-icon-blue">{"</>"}</div>
+                <div>
+                  <h3>Programming Languages</h3>
+                  <p>9 skills</p>
+                </div>
+              </div>
+              <span class="skill-toggle">⌄</span>
+            </button>
+            <div class="skill-body">
+              <div class="skill-tags">
+                <span>Python</span>
+                <span>Java</span>
+                <span>JavaScript</span>
+                <span>C</span>
+                <span>C++</span>
+                <span>C#</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>R</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Frontend -->
+          <article class="skill-card" data-skill-index="1">
+            <button class="skill-header">
+              <div class="skill-header-main">
+                <div class="skill-icon skill-icon-purple">🌐</div>
+                <div>
+                  <h3>Frontend</h3>
+                  <p>3 skills</p>
+                </div>
+              </div>
+              <span class="skill-toggle">⌄</span>
+            </button>
+            <div class="skill-body">
+              <div class="skill-tags">
+                <span>React</span>
+                <span>Vite</span>
+                <span>HTML/CSS</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Backend -->
+          <article class="skill-card" data-skill-index="2">
+            <button class="skill-header">
+              <div class="skill-header-main">
+                <div class="skill-icon skill-icon-green">🖥️</div>
+                <div>
+                  <h3>Backend</h3>
+                  <p>4 skills</p>
+                </div>
+              </div>
+              <span class="skill-toggle">⌄</span>
+            </button>
+            <div class="skill-body">
+              <div class="skill-tags">
+                <span>FastAPI</span>
+                <span>Spring Boot</span>
+                <span>Spring WebFlux</span>
+                <span>Flask</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Data & AI/ML -->
+          <article class="skill-card" data-skill-index="3">
+            <button class="skill-header">
+              <div class="skill-header-main">
+                <div class="skill-icon skill-icon-pink">🧠</div>
+                <div>
+                  <h3>Data &amp; AI/ML</h3>
+                  <p>8 skills</p>
+                </div>
+              </div>
+              <span class="skill-toggle">⌄</span>
+            </button>
+            <div class="skill-body">
+              <div class="skill-tags">
+                <span>Pandas</span>
+                <span>NumPy</span>
+                <span>scikit-learn</span>
+                <span>TensorFlow</span>
+                <span>Prophet</span>
+                <span>FAISS</span>
+                <span>Sentence-Transformers</span>
+                <span>Transformers</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Databases -->
+          <article class="skill-card" data-skill-index="4">
+            <button class="skill-header">
+              <div class="skill-header-main">
+                <div class="skill-icon skill-icon-cyan">🗄️</div>
+                <div>
+                  <h3>Databases</h3>
+                  <p>2 skills</p>
+                </div>
+              </div>
+              <span class="skill-toggle">⌄</span>
+            </button>
+            <div class="skill-body">
+              <div class="skill-tags">
+                <span>PostgreSQL</span>
+                <span>MySQL</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- DevOps & Cloud -->
+          <article class="skill-card" data-skill-index="5">
+            <button class="skill-header">
+              <div class="skill-header-main">
+                <div class="skill-icon skill-icon-orange">☁️</div>
+                <div>
+                  <h3>DevOps &amp; Cloud</h3>
+                  <p>5 skills</p>
+                </div>
+              </div>
+              <span class="skill-toggle">⌄</span>
+            </button>
+            <div class="skill-body">
+              <div class="skill-tags">
+                <span>Docker</span>
+                <span>Docker Compose</span>
+                <span>GitHub Actions</span>
+                <span>Vercel</span>
+                <span>AWS (basic)</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Security & APIs -->
+          <article class="skill-card" data-skill-index="6">
+            <button class="skill-header">
+              <div class="skill-header-main">
+                <div class="skill-icon skill-icon-red">🛡️</div>
+                <div>
+                  <h3>Security &amp; APIs</h3>
+                  <p>6 skills</p>
+                </div>
+              </div>
+              <span class="skill-toggle">⌄</span>
+            </button>
+            <div class="skill-body">
+              <div class="skill-tags">
+                <span>REST APIs</span>
+                <span>API-driven architectures</span>
+                <span>Threat Analysis</span>
+                <span>Phishing Detection</span>
+                <span>VirusTotal API</span>
+                <span>Real-time Inference</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tools & IDEs -->
+          <article class="skill-card" data-skill-index="7">
+            <button class="skill-header">
+              <div class="skill-header-main">
+                <div class="skill-icon skill-icon-yellow">🛠️</div>
+                <div>
+                  <h3>Tools &amp; IDEs</h3>
+                  <p>5 skills</p>
+                </div>
+              </div>
+              <span class="skill-toggle">⌄</span>
+            </button>
+            <div class="skill-body">
+              <div class="skill-tags">
+                <span>Git</span>
+                <span>VS Code</span>
+                <span>PyCharm</span>
+                <span>IntelliJ</span>
+                <span>Eclipse</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section section-gradient">
+      <div class="section-inner">
+        <div class="section-header center">
+          <h2 class="section-title">Featured Projects</h2>
+          <div class="section-underline"></div>
+          <p class="section-subtitle">
+            Innovative solutions combining AI and modern web technologies
+          </p>
+        </div>
+
+        <article class="project-card">
+          <div class="project-glow"></div>
+          <div class="project-inner">
+            <div class="project-image">
+              <img src="img/omnilens.png" alt="OmniLens Security Scanner" />
+              <div class="project-image-overlay"></div>
+            </div>
+            <div class="project-content">
+              <div class="project-tag">Featured Project</div>
+              <h3 class="project-title">OmniLens</h3>
+              <p class="project-subtitle">
+                Real-time AI security scanner for suspicious messages
+              </p>
+              <p class="project-description">
+                An end-to-end security tool that analyzes messages (email, SMS,
+                chat) in real time to detect phishing, spam and malware
+                indicators. Features a React front end connected to a FastAPI
+                backend using embeddings, ML models and heuristics to return
+                concise risk scores, evidence, and remediation suggestions.
+              </p>
+
+              <div class="project-highlights">
+                <div>🛡️ Phishing Detection</div>
+                <div>⚡ Real-time Analysis</div>
+                <div>🎯 ML Classification</div>
+              </div>
+
+              <div class="project-tags">
+                <span>React</span>
+                <span>FastAPI</span>
+                <span>Machine Learning</span>
+                <span>Python</span>
+                <span>TypeScript</span>
+              </div>
+
+              <a
+                href="https://github.com/Aryankn29"
+                target="_blank"
+                rel="noreferrer"
+                class="btn-secondary"
+              >
+                <span>View Project</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <p class="projects-more">More projects coming soon...</p>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-contact">
+      <div class="contact-bg"></div>
+
+      <div class="section-inner contact-inner">
+        <div class="section-header center">
+          <h2 class="section-title">Get In Touch</h2>
+          <div class="section-underline"></div>
+          <p class="section-subtitle">
+            Interested in collaborating or have a question? Feel free to reach
+            out!
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <a href="mailto:aryankn29@gmail.com" class="contact-card">
+            <div class="contact-icon" aria-hidden="true"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <p class="contact-label">Email</p>
+              <p class="contact-value">aryankn29@gmail.com</p>
+            </div>
+          </a>
+
+          <a
+            href="https://github.com/Aryankn29"
+            class="contact-card"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <div class="contact-icon" aria-hidden="true"><i class="fa-brands fa-github"></i></div>
+            <div>
+              <p class="contact-label">GitHub</p>
+              <p class="contact-value">github.com/Aryankn29</p>
+            </div>
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/aryan-namboodiri"
+            class="contact-card"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <div class="contact-icon" aria-hidden="true"><i class="fa-brands fa-linkedin"></i></div>
+            <div>
+              <p class="contact-label">LinkedIn</p>
+              <p class="contact-value">linkedin.com/in/aryan-namboodiri</p>
+            </div>
+          </a>
+
+          <div class="contact-card">
+            <div class="contact-icon" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <p class="contact-label">Location</p>
+              <p class="contact-value">Arizona, USA</p>
+            </div>
+          </div>
+        </div>
+
+        <footer class="footer">
+          <div class="footer-line"></div>
+          <p>© 2025 Portfolio. Built with HTML, CSS &amp; JavaScript</p>
+        </footer>
+      </div>
+    </section>
+
+    <script>
+      // Smooth scroll for all buttons/links with data-scroll-target
+      document.querySelectorAll('[data-scroll-target]').forEach((el) => {
+        el.addEventListener('click', () => {
+          const id = el.getAttribute('data-scroll-target');
+          const target = document.getElementById(id);
+          if (target) {
+            target.scrollIntoView({ behavior: 'smooth' });
+          }
+          // Close mobile nav if open
+          const mobile = document.getElementById('nav-mobile');
+          if (mobile && mobile.classList.contains('open')) {
+            mobile.classList.remove('open');
+          }
+        });
+      });
+
+      // Navigation background on scroll
+      const nav = document.getElementById('top-nav');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+          nav.classList.add('nav-scrolled');
+        } else {
+          nav.classList.remove('nav-scrolled');
+        }
+      });
+
+      // Mobile nav toggle
+      const burger = document.getElementById('nav-burger');
+      const mobileNav = document.getElementById('nav-mobile');
+      burger.addEventListener('click', () => {
+        mobileNav.classList.toggle('open');
+        burger.classList.toggle('open');
+      });
+
+      // Simple accordion for skills
+      document
+        .querySelectorAll('#skills-accordion .skill-card')
+        .forEach((card) => {
+          const header = card.querySelector('.skill-header');
+          header.addEventListener('click', () => {
+            card.classList.toggle('expanded');
+          });
+        });
+
+      // Auto-update "X skills" counts based on the number of tags in each card
+      document.querySelectorAll('#skills-accordion .skill-card').forEach((card) => {
+        const countEl = card.querySelector('.skill-header-main p');
+        const tags = card.querySelectorAll('.skill-tags span');
+        if (countEl) {
+          const n = tags.length;
+          countEl.textContent = `${n} skill${n === 1 ? '' : 's'}`;
+        }
+      });
+
+      // Hero particles using canvas
+      const canvas = document.getElementById('hero-particles');
+      const ctx = canvas.getContext('2d');
+
+      function resizeCanvas() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      }
+
+      resizeCanvas();
+      window.addEventListener('resize', resizeCanvas);
+
+      const particles = [];
+      const PARTICLE_COUNT = 60;
+
+      function createParticle() {
+        return {
+          x: Math.random() * canvas.width,
+          y: canvas.height + Math.random() * canvas.height,
+          size: Math.random() * 2 + 1,
+          speedY: Math.random() * 0.5 + 0.5,
+          driftX: (Math.random() - 0.5) * 0.5,
+          opacity: 0,
+          life: 0,
+          maxLife: Math.random() * 300 + 200,
+        };
+      }
+
+      for (let i = 0; i < PARTICLE_COUNT; i++) {
+        particles.push(createParticle());
+      }
+
+      function updateParticles() {
+        particles.forEach((p) => {
+          p.y -= p.speedY;
+          p.x += p.driftX;
+          p.life++;
+
+          const halfLife = p.maxLife / 2;
+          if (p.life < halfLife) {
+            p.opacity = p.life / halfLife;
+          } else {
+            p.opacity = 1 - (p.life - halfLife) / halfLife;
+          }
+
+          if (p.y < -10 || p.life > p.maxLife) {
+            Object.assign(p, createParticle(), {
+              y: canvas.height + 10,
+            });
+          }
+        });
+      }
+
+      function drawParticles() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        particles.forEach((p) => {
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(212, 175, 55, ${p.opacity})`;
+          ctx.fill();
+        });
+      }
+
+      function animate() {
+        updateParticles();
+        drawParticles();
+        requestAnimationFrame(animate);
+      }
+
+      animate();
+    </script>
 </body>
 </html>
